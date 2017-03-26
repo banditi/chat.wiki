@@ -2,3 +2,4 @@
 * [[Contributing]]
 * [[Client]]
 * [[Server API]]
+* [[Code quality]]
