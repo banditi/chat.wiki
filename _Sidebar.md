@@ -1,6 +1,7 @@
 * [[Quick start]]
 * [[Contributing]]
 * [[Client]]
-* [[Server API]]
+* [[Server]]
+  * [[API]]
 * [[Code quality]]
 * [[Team]]
